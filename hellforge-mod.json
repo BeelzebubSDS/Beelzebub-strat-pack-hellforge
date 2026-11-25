@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "giblett.beelzebub-pack",
+  "name": "Beelzebub's Strat Pack",
+  "version": "1.13.1",
+  "description": "Fourteen new stratagems under a Beelzebub's Strat Pack heading of their own in the selection screen: the Orbital Incendiary Gatling Barrage, the Orbital Arc Barrage, the Orbital Plasma Barrage, the FLK-28 Belt-Fed Flak Cannon, the ARC-11 Pylon Launcher, the GL-I4 Incinerator, the B/TX-80 Sanitiser, the EXO-51P Prism exosuit, the TD-330 Hyperion tank (with the PLAS-39 Accelerator Rifle's warbond), the TD-115 Cerberus twin-laser tank, and the A/FLK-28 Flak, A/TX-40 Gas, A/FM-17 Flame Mortar and A/AM-12 Airburst Mortar Sentries. Each owns its weapon or sentry, rounds and damage, so they and their vanilla counterparts can all share a mission without swapping projectiles. 1.9.0: every hit and blast is a row of the pack's own, so the HellForge editor (F8) can tune them; with the Explosives Library (0.3.0+) installed, every explosion is the pack's own too (radius and damage editable, nothing vanilla changed).",
+  "icon": "icon.png",
+  "gameplay": true,
+  "code": {
+    "dll": "beelzebub_pack.dll",
+    "sdk": 8
+  }
+}

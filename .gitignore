@@ -1,0 +1,22 @@
+# Build output (published as GitHub Release assets instead)
+build/
+*.dll
+*.lib
+*.exp
+*.pdb
+
+*.o
+*.obj
+
+# Packaged mod zips
+*.zip
+
+# Runtime settings / logs
+*.ini
+*.log
+
+# Editors
+.vs/
+.vscode/
+.idea/
+compile_commands.json

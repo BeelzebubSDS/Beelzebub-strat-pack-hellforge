@@ -1,0 +1,1909 @@
+{
+ "format": 1,
+ "patches": [
+  {
+   "archives": [
+    "4fee9cc13c0b4cec"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0xFE3B29B2CFA63F9B",
+     "name": "giblett/incinerator/models/incinerator",
+     "replace": [
+      {
+       "from": "0xC59E93D8B1BC190D",
+       "to": "giblett/incinerator/models/incinerator/m_body"
+      },
+      {
+       "from": "0xDDAA95E612F4468F",
+       "to": "giblett/incinerator/models/incinerator/m_parts"
+      },
+      {
+       "from": "0x4EE197E0E9FFA096",
+       "to": "giblett/incinerator/models/incinerator/m_accent"
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xC59E93D8B1BC190D",
+     "name": "giblett/incinerator/models/incinerator/m_body",
+     "replace": [
+      {
+       "from": "0x6A31354B7F177E3D",
+       "to": "giblett/incinerator/models/incinerator/lut_body"
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xDDAA95E612F4468F",
+     "name": "giblett/incinerator/models/incinerator/m_parts",
+     "replace": [
+      {
+       "from": "0xD1C943C12A564150",
+       "to": "giblett/incinerator/models/incinerator/lut_parts"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x6A31354B7F177E3D",
+     "name": "giblett/incinerator/models/incinerator/lut_body",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.32,
+         0.03,
+         0.03
+        ]
+       },
+       "7": {
+        "0": [
+         0.32,
+         0.03,
+         0.03
+        ]
+       }
+      }
+     }
+    },
+    {
+     "type": "texture",
+     "copy": "0xD1C943C12A564150",
+     "name": "giblett/incinerator/models/incinerator/lut_parts",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.95,
+         0.42,
+         0.05
+        ]
+       }
+      }
+     }
+    },
+    {
+     "type": "material",
+     "copy": "0x4EE197E0E9FFA096",
+     "name": "giblett/incinerator/models/incinerator/m_accent",
+     "replace": [
+      {
+       "from": "0x520BFC09DF9A5E8A",
+       "to": "giblett/incinerator/models/incinerator/lut_accent"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x520BFC09DF9A5E8A",
+     "name": "giblett/incinerator/models/incinerator/lut_accent",
+     "lut": {
+      "rows": {
+       "2": {
+        "0": [
+         0.37,
+         0.0,
+         0.0
+        ],
+        "2": [
+         0.68,
+         0.08,
+         0.05
+        ]
+       },
+       "7": {
+        "5": [
+         0.81,
+         0.12,
+         0.06
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "archives": [
+    "f24cfa612428175b"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x88C2D09AD85A7C9F",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_cannon",
+     "replace": [
+      {
+       "from": "0xD5EC244A652B5541",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_cannon/m_weapon",
+       "at": [
+        "0x2FEC"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xD5EC244A652B5541",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_cannon/m_weapon",
+     "replace": [
+      {
+       "from": "0x4FC1047990C74F33",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_cannon/lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x4FC1047990C74F33",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_cannon/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": "#E8B020"
+       }
+      }
+     }
+    },
+    {
+     "type": "unit",
+     "copy": "0xBB4B15B588F974FD",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_backpack",
+     "replace": [
+      {
+       "from": "0x6CAABD8C3D88013E",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_backpack/m_body_a",
+       "at": [
+        "0x23A4"
+       ]
+      },
+      {
+       "from": "0x039C6BAE0CF300BE",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_backpack/m_body_b",
+       "at": [
+        "0x23B4"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x6CAABD8C3D88013E",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_backpack/m_body_a",
+     "replace": [
+      {
+       "from": "0x2063FC2A59792DE2",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_backpack/lut_a",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x039C6BAE0CF300BE",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_backpack/m_body_b",
+     "replace": [
+      {
+       "from": "0x27598A6DF82CEC15",
+       "to": "giblett/belt_fed_flak_cannon/models/flak_backpack/lut_b",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x2063FC2A59792DE2",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_backpack/lut_a",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": "#E8B020"
+       }
+      }
+     }
+    },
+    {
+     "type": "texture",
+     "copy": "0x27598A6DF82CEC15",
+     "name": "giblett/belt_fed_flak_cannon/models/flak_backpack/lut_b",
+     "lut": {
+      "rows": {
+       "5": {
+        "0": "#E8B020"
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "archives": [
+    "7d72a031b0b3c618"
+   ],
+   "resources": [
+    {
+     "type": "wwise_bank",
+     "include": [
+      "0x09CCB80AE5DF1218",
+      "0x7872817FC8F73DB4"
+     ]
+    },
+    {
+     "type": "particles",
+     "include": [
+      "0x0534FF3653CC0CEE",
+      "0x2D1F9CB560E84EAE",
+      "0x4F069F48CE3CDB45",
+      "0x61A844A05923DB53",
+      "0x68358A1CC55AFDDB",
+      "0x6BF2D192071AF21F",
+      "0xA3F78867A59662C4"
+     ]
+    },
+    {
+     "type": "wwise_dep",
+     "include": [
+      "0x09CCB80AE5DF1218",
+      "0x7872817FC8F73DB4"
+     ]
+    },
+    {
+     "type": "material",
+     "include": [
+      "0x1747F46EBCD38B89",
+      "0x37E327A5D5DD99E3",
+      "0x395D7E5B74BCAD1B",
+      "0x6BD2E56FB7BCEC27",
+      "0x701352A31E18AEF9",
+      "0x906550F1C04F4C1E",
+      "0xB3479E208FA6851A",
+      "0xC2577F2C8BA46FF7",
+      "0xC9231206E9B43232",
+      "0xD6E75D04DF4E9B28",
+      "0xF451FFC475E1DAF5",
+      "0xF66F466EFAE9034E",
+      "0xFA652423406182D3"
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "154bd6143819df7d"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x37CDE43876BA26BB",
+     "name": "giblett/flak_sentry/models/body",
+     "replace": [
+      {
+       "from": "0xFEECE0654E8EDFD4",
+       "to": "giblett/flak_sentry/models/body/m_body"
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xFEECE0654E8EDFD4",
+     "name": "giblett/flak_sentry/models/body/m_body",
+     "replace": [
+      {
+       "from": "0xB8FA9DFE0197E863",
+       "to": "giblett/flak_sentry/models/body/lut"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0xB8FA9DFE0197E863",
+     "name": "giblett/flak_sentry/models/body/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.64,
+         0.57,
+         0.48
+        ],
+        "2": [
+         0.512,
+         0.456,
+         0.384
+        ]
+       },
+       "4": {
+        "0": [
+         0.64,
+         0.57,
+         0.48
+        ],
+        "2": [
+         0.512,
+         0.456,
+         0.384
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "archives": [
+    "1577e917ad1f287d"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x820CC3BAFE962858",
+     "name": "giblett/gas_sentry/models/body",
+     "replace": [
+      {
+       "from": "0x11057909C7D54142",
+       "to": "giblett/gas_sentry/models/body/m_body"
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x11057909C7D54142",
+     "name": "giblett/gas_sentry/models/body/m_body",
+     "replace": [
+      {
+       "from": "0x46472F4B69601822",
+       "to": "giblett/gas_sentry/models/body/lut"
+      },
+      {
+       "from": "0x7AC0A9CA7C966370",
+       "to": "giblett/gas_sentry/models/body/decals"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x46472F4B69601822",
+     "name": "giblett/gas_sentry/models/body/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.269531,
+         0.296875,
+         0.253906
+        ],
+        "2": [
+         0.210938,
+         0.207031,
+         0.191406
+        ]
+       }
+      }
+     }
+    },
+    {
+     "icon": "images/gas_sentry_decals.png",
+     "name": "giblett/gas_sentry/models/body/decals",
+     "prepare": "image"
+    }
+   ]
+  },
+  {
+   "archives": [
+    "8c5a99a9a40d5b8d"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x51A0812E3BCE2D74",
+     "name": "giblett/airburst_mortar_sentry/models/body",
+     "replace": [
+      {
+       "from": "0x98DA00F51004E985",
+       "to": "giblett/airburst_mortar_sentry/models/body/m_body"
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x98DA00F51004E985",
+     "name": "giblett/airburst_mortar_sentry/models/body/m_body",
+     "replace": [
+      {
+       "from": "0x8BE07DA55E606309",
+       "to": "giblett/airburst_mortar_sentry/models/body/lut"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x8BE07DA55E606309",
+     "name": "giblett/airburst_mortar_sentry/models/body/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.909804,
+         0.690196,
+         0.12549
+        ],
+        "2": [
+         0.727843,
+         0.552157,
+         0.100392
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "archives": [
+    "71d9ea5d656b09b8"
+   ],
+   "resources": [
+    {
+     "type": "material",
+     "copy": "0x1ECC9363A6CDCAB1",
+     "name": "giblett/flame_mortar_sentry/models/body/m_body",
+     "replace": [
+      {
+       "from": "0x23244937F4188A52",
+       "to": "giblett/flame_mortar_sentry/models/body/lut"
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x23244937F4188A52",
+     "name": "giblett/flame_mortar_sentry/models/body/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": [
+         0.3,
+         0.035,
+         0.03
+        ],
+        "2": [
+         0.24,
+         0.028,
+         0.024
+        ]
+       },
+       "2": {
+        "0": [
+         0.85,
+         0.32,
+         0.03
+        ],
+        "2": [
+         0.68,
+         0.256,
+         0.024
+        ]
+       },
+       "3": {
+        "0": [
+         0.85,
+         0.32,
+         0.03
+        ],
+        "2": [
+         0.68,
+         0.256,
+         0.024
+        ]
+       },
+       "4": {
+        "0": [
+         0.85,
+         0.32,
+         0.03
+        ],
+        "2": [
+         0.68,
+         0.256,
+         0.024
+        ]
+       },
+       "6": {
+        "0": [
+         0.85,
+         0.32,
+         0.03
+        ],
+        "2": [
+         0.68,
+         0.256,
+         0.024
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "archives": [
+    "df16f5c644edc2b1"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x78A8185F63A70795",
+     "name": "giblett/sanitiser/models/sanitiser",
+     "replace": [
+      {
+       "from": "0xCB7AB3D216799D83",
+       "to": "giblett/sanitiser/models/sanitiser/m_weapon",
+       "at": [
+        "0x26DC"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xCB7AB3D216799D83",
+     "name": "giblett/sanitiser/models/sanitiser/m_weapon",
+     "replace": [
+      {
+       "from": "0x786289C004DB8717",
+       "to": "giblett/sanitiser/models/sanitiser/lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0x786289C004DB8717",
+     "name": "giblett/sanitiser/models/sanitiser/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": "#363834"
+       },
+       "5": {
+        "0": "#B9AE3F"
+       }
+      }
+     }
+    },
+    {
+     "type": "unit",
+     "copy": "0x43EB1C3C1A1860E0",
+     "name": "giblett/sanitiser/models/sanitiser_backpack",
+     "replace": [
+      {
+       "from": "0x16D2F579824687F0",
+       "to": "giblett/sanitiser/models/sanitiser_backpack/m_body_a",
+       "at": [
+        "0x2288"
+       ]
+      },
+      {
+       "from": "0xB3F6672EA0C13E8D",
+       "to": "giblett/sanitiser/models/sanitiser_backpack/m_body_b",
+       "at": [
+        "0x2290"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x16D2F579824687F0",
+     "name": "giblett/sanitiser/models/sanitiser_backpack/m_body_a",
+     "replace": [
+      {
+       "from": "0x786289C004DB8717",
+       "to": "giblett/sanitiser/models/sanitiser/lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0xB3F6672EA0C13E8D",
+     "name": "giblett/sanitiser/models/sanitiser_backpack/m_body_b",
+     "replace": [
+      {
+       "from": "0x786289C004DB8717",
+       "to": "giblett/sanitiser/models/sanitiser/lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "70d708e5fd627493"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0x3828E2051AA9E897",
+     "name": "giblett/pylon_launcher/models/pylon_launcher",
+     "replace": [
+      {
+       "from": "0x3CFECC1C9F2968FB",
+       "to": "giblett/pylon_launcher/models/pylon_launcher/m_weapon",
+       "at": [
+        "0x4C10"
+       ]
+      },
+      {
+       "from": "0x32EA2B072071B207",
+       "to": "giblett/pylon_launcher/models/pylon_launcher/m_projectile",
+       "at": [
+        "0x4C28"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "material",
+     "copy": "0x3CFECC1C9F2968FB",
+     "name": "giblett/pylon_launcher/models/pylon_launcher/m_weapon",
+     "replace": [
+      {
+       "from": "0xBE722135C2DD7825",
+       "to": "giblett/pylon_launcher/models/pylon_launcher/lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0xBE722135C2DD7825",
+     "name": "giblett/pylon_launcher/models/pylon_launcher/lut",
+     "lut": {
+      "rows": {
+       "1": {
+        "0": "#111C45"
+       },
+       "3": {
+        "0": "#111C45",
+        "2": "#0C1433"
+       },
+       "6": {
+        "0": "#6EC6FF",
+        "5": "#6EC6FF",
+        "6": "#6EC6FF"
+       }
+      }
+     }
+    },
+    {
+     "type": "material",
+     "copy": "0x32EA2B072071B207",
+     "name": "giblett/pylon_launcher/models/pylon_launcher/m_projectile",
+     "replace": [
+      {
+       "from": "0xCC4B43C1E8B66EA0",
+       "to": "giblett/pylon_launcher/models/pylon_launcher/spear_lut",
+       "at": [
+        "0x114"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "texture",
+     "copy": "0xCC4B43C1E8B66EA0",
+     "name": "giblett/pylon_launcher/models/pylon_launcher/spear_lut",
+     "lut": {
+      "rows": {
+       "2": {
+        "0": "#111C45",
+        "2": "#0C1433"
+       }
+      }
+     }
+    },
+    {
+     "type": "unit",
+     "copy": "0xF21E8DD5E27FEF7C",
+     "name": "giblett/pylon_launcher/models/pylon_spear",
+     "replace": [
+      {
+       "from": "0x32EA2B072071B207",
+       "to": "giblett/pylon_launcher/models/pylon_launcher/m_projectile",
+       "at": [
+        "0x4E8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "335a97fa3774906e"
+   ],
+   "resources": [
+    {
+     "type": "unit",
+     "copy": "0xF00C349422E8E320",
+     "name": "giblett/incinerator/models/deployer",
+     "replace": [
+      {
+       "from": "0xF00C349422E8E320",
+       "to": "0x0000000000000000",
+       "at": [
+        "0x20"
+       ]
+      },
+      {
+       "from": "0x0000000000000000",
+       "to": "0xC3FA000000000000",
+       "at": [
+        "0x3D8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x1C70"
+       ]
+      },
+      {
+       "from": "0x3F00000000000000",
+       "to": "0x320584CB00000000",
+       "at": [
+        "0x1C78"
+       ]
+      },
+      {
+       "from": "0x000000003F5DB3D7",
+       "to": "0x000000003F800000",
+       "at": [
+        "0x1C80"
+       ]
+      },
+      {
+       "from": "0x3E54AE1C3F800000",
+       "to": "0x3A07FFBF3F800000",
+       "at": [
+        "0x1C90"
+       ]
+      },
+      {
+       "from": "0xBDDCD6AB3EB7A7B7",
+       "to": "0xBFE767043ED43855",
+       "at": [
+        "0x1C98"
+       ]
+      },
+      {
+       "from": "0x0000000000000000",
+       "to": "0xC3FA000000000000",
+       "at": [
+        "0x2118"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F800000C3FA0000",
+       "at": [
+        "0x25E8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3E70"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x3E80"
+       ]
+      },
+      {
+       "from": "0x3EB7A7B73E54AE1C",
+       "to": "0x3ED438553A07FFBF",
+       "at": [
+        "0x3EA0"
+       ]
+      },
+      {
+       "from": "0x3F8000003FE6FE91",
+       "to": "0x3F8000003DD64F7B",
+       "at": [
+        "0x3EA8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3EB0"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x3EC0"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x3ED0"
+       ]
+      },
+      {
+       "from": "0x3EEA31903E0C09FC",
+       "to": "0x3EEDD3CEBDE1D522",
+       "at": [
+        "0x3EE0"
+       ]
+      },
+      {
+       "from": "0x3F8000003FA6DDA6",
+       "to": "0x3F800000BECAEFCF",
+       "at": [
+        "0x3EE8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3EF0"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x3F00"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x3F10"
+       ]
+      },
+      {
+       "from": "0x3EB19A323EA809D9",
+       "to": "0x3EEDD3CE3DE2E5CE",
+       "at": [
+        "0x3F20"
+       ]
+      },
+      {
+       "from": "0x3F8000003FA6DDA6",
+       "to": "0x3F800000BECAEFCF",
+       "at": [
+        "0x3F28"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3F30"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x3F40"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x3F50"
+       ]
+      },
+      {
+       "from": "0x3EEA31983E0C09E3",
+       "to": "0x3EEDD3CEBDE1D55C",
+       "at": [
+        "0x3F60"
+       ]
+      },
+      {
+       "from": "0x3F8000003FC9491B",
+       "to": "0x3F800000BE0283F0",
+       "at": [
+        "0x3F68"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3F70"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x3F80"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x3F90"
+       ]
+      },
+      {
+       "from": "0x3EB19A323EA809D9",
+       "to": "0x3EEDD3CE3DE2E5CE",
+       "at": [
+        "0x3FA0"
+       ]
+      },
+      {
+       "from": "0x3F8000003FC9491B",
+       "to": "0x3F800000BE0283F0",
+       "at": [
+        "0x3FA8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3FB0"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x3FC0"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x3FD0"
+       ]
+      },
+      {
+       "from": "0x3EEA31983E0C09E3",
+       "to": "0x3EEDD3CEBDE1D55C",
+       "at": [
+        "0x3FE0"
+       ]
+      },
+      {
+       "from": "0x3F8000003F2F7144",
+       "to": "0x3F800000BF81E0F7",
+       "at": [
+        "0x3FE8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x3FF0"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x4000"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x4010"
+       ]
+      },
+      {
+       "from": "0x3EB19A323EA809D9",
+       "to": "0x3EEDD3CE3DE2E5CE",
+       "at": [
+        "0x4020"
+       ]
+      },
+      {
+       "from": "0x3F8000003F2F7144",
+       "to": "0x3F800000BF81E0F7",
+       "at": [
+        "0x4028"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4030"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x4040"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x4050"
+       ]
+      },
+      {
+       "from": "0x3EEA31983E0C09E3",
+       "to": "0x3EEDD3CEBDE1D55C",
+       "at": [
+        "0x4060"
+       ]
+      },
+      {
+       "from": "0x3F8000003F73E2F3",
+       "to": "0x3F800000BF3F5040",
+       "at": [
+        "0x4068"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4070"
+       ]
+      },
+      {
+       "from": "0xA5BF222DA55CB3B4",
+       "to": "0xA5DCB3B4986637B0",
+       "at": [
+        "0x4080"
+       ]
+      },
+      {
+       "from": "0xBF5DB3D7BF000000",
+       "to": "0xBF800000B20584CB",
+       "at": [
+        "0x4090"
+       ]
+      },
+      {
+       "from": "0x3EB19A323EA809D9",
+       "to": "0x3EEDD3CE3DE2E5CE",
+       "at": [
+        "0x40A0"
+       ]
+      },
+      {
+       "from": "0x3F8000003F73E2F3",
+       "to": "0x3F800000BF3F5040",
+       "at": [
+        "0x40A8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x40B0"
+       ]
+      },
+      {
+       "from": "0xBD8C0ED1BD21B994",
+       "to": "0xBDA1B994B028B29C",
+       "at": [
+        "0x40C0"
+       ]
+      },
+      {
+       "from": "0x3F5D029A3EFF3358",
+       "to": "0x3F7F335832051A0E",
+       "at": [
+        "0x40D0"
+       ]
+      },
+      {
+       "from": "0x3EA8DFE93E42FFFA",
+       "to": "0x3EC2FFEE34673826",
+       "at": [
+        "0x40E0"
+       ]
+      },
+      {
+       "from": "0x3F8000003F92DA0A",
+       "to": "0x3F800000BF0D7F1E",
+       "at": [
+        "0x40E8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x40F0"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4100"
+       ]
+      },
+      {
+       "from": "0x3EE3436C3E040940",
+       "to": "0x3EE5D32BBDE1D55C",
+       "at": [
+        "0x4120"
+       ]
+      },
+      {
+       "from": "0x3F8000003F2F7144",
+       "to": "0x3F800000BF81E0F7",
+       "at": [
+        "0x4128"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4130"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4140"
+       ]
+      },
+      {
+       "from": "0x3EAAAC063EA40987",
+       "to": "0x3EE5D32B3DE2E5CE",
+       "at": [
+        "0x4160"
+       ]
+      },
+      {
+       "from": "0x3F8000003F2F7144",
+       "to": "0x3F800000BF81E0F7",
+       "at": [
+        "0x4168"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4170"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4180"
+       ]
+      },
+      {
+       "from": "0x3EE3436C3E040940",
+       "to": "0x3EE5D32BBDE1D55C",
+       "at": [
+        "0x41A0"
+       ]
+      },
+      {
+       "from": "0x3F8000003F73E2F3",
+       "to": "0x3F800000BF3F5040",
+       "at": [
+        "0x41A8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x41B0"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x41C0"
+       ]
+      },
+      {
+       "from": "0x3EAAAC063EA40987",
+       "to": "0x3EE5D32B3DE2E5CE",
+       "at": [
+        "0x41E0"
+       ]
+      },
+      {
+       "from": "0x3F8000003F73E2F3",
+       "to": "0x3F800000BF3F5040",
+       "at": [
+        "0x41E8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x41F0"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4200"
+       ]
+      },
+      {
+       "from": "0x3EE343643E040958",
+       "to": "0x3EE5D32BBDE1D522",
+       "at": [
+        "0x4220"
+       ]
+      },
+      {
+       "from": "0x3F8000003FA6DDA6",
+       "to": "0x3F800000BECAEFCF",
+       "at": [
+        "0x4228"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4230"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4240"
+       ]
+      },
+      {
+       "from": "0x3EAAAC063EA40987",
+       "to": "0x3EE5D32B3DE2E5CE",
+       "at": [
+        "0x4260"
+       ]
+      },
+      {
+       "from": "0x3F8000003FA6DDA6",
+       "to": "0x3F800000BECAEFCF",
+       "at": [
+        "0x4268"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x4270"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x4280"
+       ]
+      },
+      {
+       "from": "0x3EE3436C3E040940",
+       "to": "0x3EE5D32BBDE1D55C",
+       "at": [
+        "0x42A0"
+       ]
+      },
+      {
+       "from": "0x3F8000003FC9491B",
+       "to": "0x3F800000BE0283F0",
+       "at": [
+        "0x42A8"
+       ]
+      },
+      {
+       "from": "0xBF0000003F5DB3D7",
+       "to": "0xB20584CB3F800000",
+       "at": [
+        "0x42B0"
+       ]
+      },
+      {
+       "from": "0x3F5DB3D73F000000",
+       "to": "0x3F800000320584CB",
+       "at": [
+        "0x42C0"
+       ]
+      },
+      {
+       "from": "0x3EAAAC063EA40987",
+       "to": "0x3EE5D32B3DE2E5CE",
+       "at": [
+        "0x42E0"
+       ]
+      },
+      {
+       "from": "0x3F8000003FC9491B",
+       "to": "0x3F800000BE0283F0",
+       "at": [
+        "0x42E8"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F800000C3FA0000",
+       "at": [
+        "0x4328"
+       ]
+      },
+      {
+       "from": "0x3F8000003F1AF2EF",
+       "to": "0x3F800000C3F9B287",
+       "at": [
+        "0x4368"
+       ]
+      },
+      {
+       "from": "0x3F8000003E844385",
+       "to": "0x3F800000C3F9DEEF",
+       "at": [
+        "0x43A8"
+       ]
+      },
+      {
+       "from": "0x3F8000003F8CCCCD",
+       "to": "0x3F800000C3F97333",
+       "at": [
+        "0x4568"
+       ]
+      },
+      {
+       "from": "0x000A000100090001",
+       "to": "0x000A000100080001",
+       "at": [
+        "0x4598"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "unit",
+     "copy": "0xE49A5AE078AAD407",
+     "name": "giblett/incinerator/mine",
+     "replace": [
+      {
+       "from": "0x3F8000003F800000",
+       "to": "0x3F0000003F000000",
+       "at": [
+        "0x2B0"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x2B8"
+       ]
+      },
+      {
+       "from": "0x3F8000003F800000",
+       "to": "0x3F0000003F000000",
+       "at": [
+        "0x3F0"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x3F8"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x680"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x690"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x6A8"
+       ]
+      },
+      {
+       "from": "0xB42EEF4C3F800000",
+       "to": "0xB3AEEF4C3F000000",
+       "at": [
+        "0x6C0"
+       ]
+      },
+      {
+       "from": "0x3F800000342EEF4C",
+       "to": "0x3F00000033AEEF4C",
+       "at": [
+        "0x6D0"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x6E8"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x7C0"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x7D0"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x7E8"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x800"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x810"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x828"
+       ]
+      },
+      {
+       "from": "0xBD464726BA32D000",
+       "to": "0xBCC64726B9B2D000",
+       "at": [
+        "0x830"
+       ]
+      },
+      {
+       "from": "0x3F8000003E6C5DE9",
+       "to": "0x3F8000003DEC5DE9",
+       "at": [
+        "0x838"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x840"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x850"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x868"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x880"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x890"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x8A8"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x8C0"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x8D0"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x8E8"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x900"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x910"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x928"
+       ]
+      },
+      {
+       "from": "0xBD464726BA32D000",
+       "to": "0xBCC64726B9B2D000",
+       "at": [
+        "0x930"
+       ]
+      },
+      {
+       "from": "0x3F8000003E6C5DE9",
+       "to": "0x3F8000003DEC5DE9",
+       "at": [
+        "0x938"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x940"
+       ]
+      },
+      {
+       "from": "0x3F80000000000000",
+       "to": "0x3F00000000000000",
+       "at": [
+        "0x950"
+       ]
+      },
+      {
+       "from": "0x000000003F800000",
+       "to": "0x000000003F000000",
+       "at": [
+        "0x968"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "335a97fa3774906e"
+   ],
+   "resources": [
+    {
+     "type": "physics",
+     "copy": "0xF00C349422E8E320",
+     "name": "giblett/incinerator/models/deployer",
+     "replace": [
+      {
+       "from": "0x3F8000003E844385",
+       "to": "0x3F800000C3FA0000",
+       "at": [
+        "0x108"
+       ]
+      },
+      {
+       "from": "0x3F8000003F1AF2EF",
+       "to": "0x3F800000C3FA0000",
+       "at": [
+        "0x19B8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "007e093ca718ca1a"
+   ],
+   "resources": [
+    {
+     "icon": "images/belt_fed_flak_cannon.png",
+     "name": "giblett/belt_fed_flak_cannon/icons/flak_cannon"
+    },
+    {
+     "icon": "images/incendiary_gatling_barrage.png",
+     "name": "giblett/incendiary_gatling_barrage/icons/incendiary_gatling_barrage"
+    },
+    {
+     "icon": "images/flak_sentry.png",
+     "name": "giblett/flak_sentry/icons/flak_sentry"
+    },
+    {
+     "icon": "images/gas_sentry.png",
+     "name": "giblett/gas_sentry/icons/gas_sentry"
+    },
+    {
+     "icon": "images/flame_mortar_sentry.png",
+     "name": "giblett/flame_mortar_sentry/icons/flame_mortar_sentry"
+    },
+    {
+     "icon": "images/airburst_mortar_sentry.png",
+     "name": "giblett/airburst_mortar_sentry/icons/airburst_mortar_sentry"
+    },
+    {
+     "icon": "images/sanitiser.png",
+     "name": "giblett/sanitiser/icons/sanitiser"
+    },
+    {
+     "icon": "images/orbital_arc_barrage.png",
+     "name": "giblett/orbital_arc_barrage/icons/orbital_arc_barrage"
+    },
+    {
+     "icon": "images/orbital_plasma_barrage.png",
+     "name": "giblett/orbital_plasma_barrage/icons/orbital_plasma_barrage"
+    },
+    {
+     "icon": "images/pylon_launcher.png",
+     "name": "giblett/pylon_launcher/icons/pylon_launcher"
+    },
+    {
+     "icon": "images/incinerator.png",
+     "name": "giblett/incinerator/icons/incinerator"
+    },
+    {
+     "icon": "images/ammo_mine.png",
+     "name": "giblett/incinerator/icons/ammo_mine",
+     "prepare": "raw"
+    },
+    {
+     "icon": "images/prism.png",
+     "name": "giblett/prism_exosuit/icons/prism"
+    },
+    {
+     "icon": "images/ammo_bolt.png",
+     "name": "giblett/prism_exosuit/icons/ammo_bolt",
+     "prepare": "raw"
+    },
+    {
+     "icon": "images/hud_laser.png",
+     "name": "giblett/prism_exosuit/icons/hud_laser",
+     "prepare": "raw"
+    },
+    {
+     "icon": "images/hud_quasar.png",
+     "name": "giblett/prism_exosuit/icons/hud_quasar",
+     "prepare": "raw"
+    }
+   ]
+  },
+  {
+   "archives": [
+    "9ba626afa44a3aa3"
+   ],
+   "resources": [
+    {
+     "type": "physics",
+     "copy": "0x0736BEE2D6328726",
+     "name": "giblett/prism_exosuit/left_arm_unit",
+     "replace": [
+      {
+       "from": "0x0736BEE2D6328726",
+       "to": "giblett/prism_exosuit/left_arm_unit"
+      }
+     ]
+    },
+    {
+     "type": "physics",
+     "copy": "0x17C5D12D8D5DEE2C",
+     "name": "giblett/prism_exosuit/right_arm_unit",
+     "replace": [
+      {
+       "from": "0x17C5D12D8D5DEE2C",
+       "to": "giblett/prism_exosuit/right_arm_unit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "9ba626afa44a3aa3"
+   ],
+   "resources": [
+    {
+     "type": "physics",
+     "copy": "0x1FA1F596769225C2",
+     "name": "giblett/rail_tank/gun_unit",
+     "replace": [
+      {
+       "from": "0x1FA1F596769225C2",
+       "to": "giblett/rail_tank/gun_unit"
+      }
+     ]
+    },
+    {
+     "type": "physics",
+     "copy": "0x1FA1F596769225C2",
+     "name": "giblett/rail_tank/plasma_unit",
+     "replace": [
+      {
+       "from": "0x1FA1F596769225C2",
+       "to": "giblett/rail_tank/plasma_unit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "archives": [
+    "007e093ca718ca1a"
+   ],
+   "resources": [
+    {
+     "icon": "images/hyperion.png",
+     "name": "giblett/rail_tank/icons/hyperion"
+    },
+    {
+     "icon": "images/hud_rail.png",
+     "name": "giblett/rail_tank/icons/hud_rail",
+     "prepare": "raw"
+    },
+    {
+     "icon": "images/hud_plasma.png",
+     "name": "giblett/rail_tank/icons/hud_plasma",
+     "prepare": "raw"
+    },
+    {
+     "icon": "images/cerberus.png",
+     "name": "giblett/laser_tank/icons/cerberus"
+    }
+   ]
+  },
+  {
+   "archives": [
+    "9ba626afa44a3aa3"
+   ],
+   "resources": [
+    {
+     "type": "physics",
+     "copy": "0xD58AE6A04EDB10DE",
+     "name": "giblett/laser_tank/laser_unit",
+     "replace": [
+      {
+       "from": "0xD58AE6A04EDB10DE",
+       "to": "giblett/laser_tank/laser_unit"
+      }
+     ]
+    },
+    {
+     "type": "physics",
+     "copy": "0xD58AE6A04EDB10DE",
+     "name": "giblett/laser_tank/laser_unit_b",
+     "replace": [
+      {
+       "from": "0xD58AE6A04EDB10DE",
+       "to": "giblett/laser_tank/laser_unit_b"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
