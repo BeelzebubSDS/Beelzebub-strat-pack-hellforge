@@ -228,9 +228,6 @@ int AddBeltFedFlakCannon(const HfApi* hf, HfMod* mod)
     rackSet[2] = (HfSet){0};
     HfRef rackRef = hf->register_entity(mod, &rack);
     if (!rackRef) return 1;
-    PickupDiagNote(hf, mod, weaponRef, HF_ENTITY_GL28_BELTFED_GRENADE_LAUNCHER, "FLK-28 weapon");
-    PickupDiagNote(hf, mod, backpackRef, HF_ENTITY_BELTFED_GRENADE_LAUNCHER_BACKPACK, "FLK-28 backpack");
-    PickupDiagNote(hf, mod, rackRef, GL28_RACK, "FLK-28 rack");
 
     /* The stratagem. */
     static uint64_t payload[2];

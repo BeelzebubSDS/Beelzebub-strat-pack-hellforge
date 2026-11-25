@@ -539,6 +539,7 @@ Its HUD icons are the Prism's battery. Nothing vanilla is changed: guns, launche
 
 1.10.17: the gunner's EMS press is passed on to the launcher, as the driver's has been since 1.10.11. The pack used to take that press out and raise the field by itself, and a player's game crashed a few seconds after a gunner's EMS (helldivers2.exe+0xd3e4ac, the same place the driver's did before 1.10.11).
 
+1.13.2: the pickup test build is removed (the "pickup diag:" log lines are gone): support weapons from a broken hellpod can be picked up again since HellForge fixed it (0.5 nightly, 16 Nov).
 1.13.1: test build for support weapons from a broken hellpod that cannot be picked up: each support weapon, backpack and rack is compared with its vanilla base at load ("pickup diag:" lines in the log; nothing changed).
 1.13.0: the Orbital Glassing Beam is out of the pack while in development: it is its own mod (Orbital Glassing Beam (dev) 0.5.0, the 1.12.6 build), to be merged back when done. The pack has fourteen stratagems.
 1.12.6: the Glassing Beam's four beams come from activating its beacon four times (1.12.5's four payload copies still made one beam, which walked 22 m off to the side); test build: the log names each extra activation and each beam's lane.

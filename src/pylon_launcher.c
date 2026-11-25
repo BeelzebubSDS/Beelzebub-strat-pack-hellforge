@@ -436,8 +436,6 @@ int AddPylonLauncher(const HfApi* hf, HfMod* mod)
     rackSet[1] = (HfSet){HF_FIELD(HellpodRack, slot1_item), HF_U64(weaponRef)};
     rackSet[2] = (HfSet){0};
     HfRef rackRef = hf->register_entity(mod, &rack);
-    PickupDiagNote(hf, mod, weaponRef, HF_ENTITY_S11_SPEARGUN, "ARC-11 weapon");
-    PickupDiagNote(hf, mod, rackRef, SPEARGUN_RACK, "ARC-11 rack");
     if (!rackRef) return 1;
 
     static uint64_t payload[2];

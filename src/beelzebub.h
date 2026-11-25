@@ -73,7 +73,4 @@ void HoldPackage(uint64_t package);
  * together, and the pack took six. With none left, its own hook on the game's per-frame update runs them. 1 = it runs. */
 int PackFrame(const HfApi* hf, HfMod* mod, HfTickCallback cb, void* user);
 
-/* (1.13.1) pickup_diag.c: compares a registered entity with its vanilla base at ENTITIES_READY (log only) */
-void PickupDiagNote(const HfApi* hf, HfMod* mod, HfRef ours, uint64_t base, const char* label);
-
 #define SUPPORT_HELLPOD 0x73F8498BFFDCF415ull /* the hellpod support weapons and sentries come in (payload[1]) */

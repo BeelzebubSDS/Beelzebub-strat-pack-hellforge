@@ -390,8 +390,6 @@ int AddIncinerator(const HfApi* hf, HfMod* mod)
     rackSet[0] = (HfSet){HF_FIELD(HellpodRack, slot0_item), HF_U64(weaponRef)};
     rackSet[1] = (HfSet){0};
     HfRef rackRef = hf->register_entity(mod, &rack);
-    PickupDiagNote(hf, mod, weaponRef, HF_ENTITY_GL52_DEESCALATOR, "GL-I4 weapon");
-    PickupDiagNote(hf, mod, rackRef, GL52_RACK, "GL-I4 rack");
     if (!rackRef) return 1;
 
     static uint64_t payload[2];
