@@ -535,8 +535,3 @@ Titan's head kill it in about 3 s.
 1.9.10: 1.9.9 put the new LoadoutEntry setting in the middle of the Quasar arm's list, which the settings fill by position: the shot's type went into the cooldown's slot, the arm was refused and the Prism left the menu. The setting is now last.
 1.9.11: TEST build: HellForge will not give the Quasar arm a LoadoutEntry of its own, so `ads_fix` 4 (on by default here, 7) clears the one it shares with the handheld LAS-99, to learn whether that record is what lets ADS take the arm. The handheld Quasar Cannon may misbehave while it is on.
 1.9.12: the shared LoadoutEntry made no difference, so the test is off (`ads_fix` 1, the Unit value, is all that stays). The ADS block now also takes the button out of the game's window messages (PeekMessage / GetMessage), which raw input sends alongside: the presses taken out of raw input still reached the game.
-
-
-## TD-35 Target Designator (1.10.0 - 1.10.9; moved out in 1.10.10)
-
-The Target Designator was built here from 1.10.0 to 1.10.9 and now has a mod of its own (`giblett.target-designator`) while it is worked out. 1.10.10 is 1.9.12 again, plus nothing else.
