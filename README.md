@@ -11,37 +11,6 @@ Mortar Sentry, the Orbital Plasma Barrage's blast, which is the PLAS-45 Epoch's 
 Urchin's pulse, which the Pylon Launcher's pylons use: each is changed only while its barrage fires or its pylons pulse
 (see their sections). With the Explosives Library installed (1.9.0, below) there are no exceptions left.
 
-## Tuning in the HellForge editor (1.9.0)
-
-Every hit and blast the pack deals is a row of its own, so the in-game editor (F8) can change it without touching a
-vanilla weapon. The defaults are the pack's numbers as before.
-
-- **Without anything else installed:** each stratagem's page (Offensive, Support Weapons, Defensive...) has its
-  cooldown and call-in, its entity's fields (handling, fire modes, spread, sentry turn speed, range, magazine, health,
-  bombardment salvos and spacing) and the projectile and damage rows it fires: the shells' and rounds' direct hits
-  (velocity, mass, drag, gravity, **pellet count**, damage, armour penetration, demolition, stagger, push, statuses).
-- **With the Explosives Library (`hade.explosives-library` 0.3.0 or later):** every explosion is the pack's own too, a
-  copy of the game's dealing a damage row of the pack's own, with its own radii: the Arc Barrage's field and its layered
-  arcs, the Plasma Barrage's Epoch blast, the Gatling's ground fire, the Flame and Airburst Mortars' blasts and burst, the
-  Incinerator's fire and mine blast, the Pylon's pulse and arcs, the Hyperion's bolt blast and the Prism's Quasar blast.
-  The blast's damage is on its stratagem's page where the vanilla page has one ("Explosion standard damage"...), and the
-  library lists every custom projectile, damage row and blast (radii included) in the editor's own categories. The
-  shared rows the pack used to change while a stratagem was active (the EMS field, the Epoch blast, the Urchin pulse,
-  the MD-I4 mine) are then never changed. Without the library every blast is the game's own, as in 1.8.x.
-- **Not in the editor yet:** the Hyperion's and Prism's weapon rows (fire rate, magazine, turret): the editor leaves a
-  vehicle's mounted weapons off a mod's page. Their rounds and damage are editable through the library's entries. The
-  pack already names its guns for the page (`editor_entities`), so they appear once the editor takes them. The Prism's
-  beam damage (the LAS-98's shared row) and the Sanitiser's Acid Storm duration (a status) cannot be copied at all.
-
-Pages: the Orbital Plasma Barrage is on the Orbital 380mm HE Barrage's page (the 120mm's is the Arc Barrage's).
-
-The log is `logs/sessions/<session>/mod-giblett.beelzebub-pack.log`; each stratagem logs what it fires at mission start.
-
-Replaces the separate HellForge mods `giblett.belt-fed-flak-cannon`, `giblett.flak-sentry`, `giblett.gas-sentry`,
-`giblett.flame-mortar-sentry`, `giblett.airburst-mortar-sentry`, `giblett.incendiary-gatling-barrage` and (1.8.0)
-`giblett.prism-exosuit` and (1.8.6) `giblett.rail-tank`: remove those
-from the mods folder (they add the same content).
-
 ## Orbital Incendiary Gatling Barrage
 
 | | |
