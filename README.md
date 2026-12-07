@@ -20,13 +20,6 @@ Urchin's pulse, which the Pylon Launcher's pylons use: each is changed only whil
 
 - The Orbital Gatling Barrage firing the game's own incendiary rounds (72, 254, 254, 254): every fourth round bursts into burning ground, 60 fires a call.
 
-### What changed from the HD2Runtime version
-
-- Its own bombardment entity with the incendiary round list: a vanilla Gatling Barrage called in the same mission keeps its rounds. Nothing is written or put back per call.
-- The ground fire's effects (Reckoning Gatling's 24-resource list) load with the Gatling package through hellforge-data.json.
-
-### Log lines (`logs/sessions/<session>/mod-giblett.beelzebub-pack.log`)
-
 - `barrage called: rounds 72 254 254 254, 4 salvos of 60`
 
 ## Orbital Arc Barrage
